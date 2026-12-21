@@ -34,4 +34,4 @@ jobs:
           tags: tag:ci
 
       - name: Deploy relay server
-        run: ssh -o StrictHostKeyChecking=no john@debian-4gb-ash-1 'cd /var/www/hoponeets && ./netproto/deploy.sh'
+        run: ssh -o StrictHostKeyChecking=no ci@debian-4gb-ash-1 "deploy hoponeets"
